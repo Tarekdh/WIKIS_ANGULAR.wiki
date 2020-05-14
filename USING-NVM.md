@@ -9,13 +9,18 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex
 choco install -y nvm
 
 * run the command : 
-* nvm install (Node version)
-* nvm list : show the list of installed node
-* nvm use v : tell nvm to use the version v
-
-
-* npm install -g @angular/cli@(version of angular cli)
-
+```
+nvm install (Node version)
+```
+```
+nvm list : show the list of installed node
+```
+```
+ nvm use v : tell nvm to use the version v
+```
+```
+npm install -g @angular/cli@(version of angular cli)
+```
 |Angular version |node version   | Angular cli version|
 |----------------| ------------- | -------------      |
 |5               |	8.17.0	 |1.7.4               | 
