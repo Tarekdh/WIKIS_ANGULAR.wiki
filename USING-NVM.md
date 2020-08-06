@@ -31,6 +31,6 @@ npm install -g @angular/cli@(version of angular cli)
 |5               |	8.17.0	 |1.7.4               | 
 |6               |	8.17.0	 |6.0.8               | 
 |7               |	10.19.0	 |7.2.2               | 
-
+|9               |	12.16.1	 |9.0.1               | 
 
 
