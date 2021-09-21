@@ -3,9 +3,7 @@
 * open cmder or PowerShell (not cmd)
 * run the command : 
 ```
-Set-ExecutionPolicy Bypass -Scope Process -Force; iex 
-((New-Object System.Net.WebClient).DownloadString
-('https://chocolatey.org/install.ps1'))
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 ```
 
 * run the command :
